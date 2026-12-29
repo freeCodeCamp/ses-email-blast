@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@aws-sdk/client-ses':
-        specifier: 3.1194.0
-        version: 3.1194.0
+        specifier: 3.1195.0
+        version: 3.1195.0
       chalk:
         specifier: 5.6.2
         version: 5.6.2
@@ -63,8 +63,8 @@ importers:
 
 packages:
 
-  '@aws-sdk/client-ses@3.1194.0':
-    resolution: {integrity: sha512-efIAJEE5urMXpaQGKiumTSu2LDJ6eby/53A5D63pE90NdVn4ednaV/idErwYvY3R8u2ULrPhWL5qVh3JI9mVFQ==}
+  '@aws-sdk/client-ses@3.1195.0':
+    resolution: {integrity: sha512-0bJla3wRCEh61NuBcUwP+/gA/oL2fjaBaopka0V6TKsq4+DPvcS+V0Uwv0ITXS/q19NpBW23j521c0N5oOHZVQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -2666,7 +2666,7 @@ packages:
 
 snapshots:
 
-  '@aws-sdk/client-ses@3.1194.0':
+  '@aws-sdk/client-ses@3.1195.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
